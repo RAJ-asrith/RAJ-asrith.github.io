@@ -10,6 +10,12 @@
   el("name").textContent = d.name;
   el("role").textContent = d.role;
   el("tagline").textContent = d.tagline;
+  el("profile-name").textContent = d.name;
+  el("profile-loc").textContent = "📍 " + d.location;
+  el("highlights").innerHTML = (d.highlights || []).map((h) => `<li>${esc(h)}</li>`).join("");
+  el("stats").innerHTML = (d.stats || [])
+    .map((s) => `<div class="stat"><span class="stat-value">${esc(s.value)}</span><span class="stat-label">${esc(s.label)}</span></div>`)
+    .join("");
   el("hero-linkedin").href = d.linkedin;
   el("hero-github").href = d.github;
 
@@ -60,6 +66,12 @@
     `<a class="btn primary" href="mailto:${esc(d.email)}">Email me</a>` +
     `<a class="btn" href="${esc(d.linkedin)}" target="_blank" rel="noopener">LinkedIn</a>` +
     `<a class="btn" href="${esc(d.github)}" target="_blank" rel="noopener">GitHub</a>`;
+
+  const io = new IntersectionObserver(
+    (entries) => entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("visible"); io.unobserve(e.target); } }),
+    { threshold: 0.12 }
+  );
+  document.querySelectorAll(".reveal").forEach((n) => io.observe(n));
 
   el("footer-line").textContent =
     `© ${new Date().getFullYear()} ${d.name} · ${d.location}`;

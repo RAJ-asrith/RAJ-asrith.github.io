@@ -14,6 +14,17 @@ window.PORTFOLIO = {
   linkedin: "https://www.linkedin.com/in/asrithrajreddy/",
   github: "https://github.com/RAJ-asrith",
   availability: "Open to entry-level roles in Hyderabad, Bengaluru, Chennai, and remote (India)",
+  stats: [
+    { value: "9 mo", label: "Internship at DRDL (DRDO)" },
+    { value: "2026", label: "B.E. Computer Science, MVSR" },
+    { value: "7.85", label: "CGPA / 10" },
+    { value: "4", label: "Role-specific résumés" },
+  ],
+  highlights: [
+    "AI chatbot with FastAPI, React.js & Ollama LLMs",
+    "PDF full-text search with Apache Lucene",
+    "Database-backed apps with Oracle & MySQL",
+  ],
 
   about: [
     "I am a Computer Science graduate from MVSR Engineering College, Hyderabad (2022–2026, CGPA 7.85/10), with nine months of software development internship experience at the Defence Research and Development Laboratory (DRDL), DRDO.",

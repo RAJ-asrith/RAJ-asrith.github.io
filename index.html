@@ -42,52 +42,69 @@
 
   <main id="top">
     <section class="hero">
-      <p class="availability" id="availability"></p>
-      <h1 id="name">Asrith Raj Reddy Poreddy</h1>
-      <p class="role" id="role"></p>
-      <p class="tagline" id="tagline"></p>
-      <div class="hero-actions">
-        <a class="btn primary" href="#projects">View projects</a>
-        <a class="btn" href="#resumes">Download résumé</a>
-        <a class="btn" id="hero-linkedin" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn" id="hero-github" target="_blank" rel="noopener">GitHub</a>
+      <div class="hero-copy reveal">
+        <p class="availability" id="availability"></p>
+        <p class="hello">Hello, I’m</p>
+        <h1 id="name">Asrith Raj Reddy Poreddy</h1>
+        <p class="role" id="role"></p>
+        <p class="tagline" id="tagline"></p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">View projects ↓</a>
+          <a class="btn" href="#resumes">Download résumé</a>
+          <a class="btn" id="hero-linkedin" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" id="hero-github" target="_blank" rel="noopener">GitHub</a>
+        </div>
       </div>
+      <aside class="profile-card reveal" aria-label="Profile highlights">
+        <div class="avatar" aria-hidden="true">AR</div>
+        <p class="profile-name" id="profile-name"></p>
+        <p class="profile-loc" id="profile-loc"></p>
+        <ul class="highlights" id="highlights"></ul>
+        <div class="stats" id="stats"></div>
+      </aside>
     </section>
 
-    <section id="about" class="section">
+    <section id="about" class="section reveal">
+      <p class="eyebrow">01 · Who I am</p>
       <h2>About</h2>
       <div id="about-body"></div>
     </section>
 
-    <section id="skills" class="section">
+    <section id="skills" class="section reveal">
+      <p class="eyebrow">02 · What I work with</p>
       <h2>Technical Skills</h2>
       <div class="grid" id="skills-grid"></div>
     </section>
 
-    <section id="experience" class="section">
+    <section id="experience" class="section reveal">
+      <p class="eyebrow">03 · Where I’ve worked</p>
       <h2>Experience</h2>
       <div id="experience-list"></div>
     </section>
 
-    <section id="projects" class="section">
+    <section id="projects" class="section reveal">
+      <p class="eyebrow">04 · What I’ve built</p>
       <h2>Projects</h2>
       <div class="grid" id="projects-grid"></div>
     </section>
 
-    <section id="education" class="section">
+    <section id="education" class="section reveal">
+      <p class="eyebrow">05 · Background</p>
       <h2>Education &amp; Certifications</h2>
       <div id="education-list"></div>
       <ul class="certs" id="certs-list"></ul>
     </section>
 
-    <section id="resumes" class="section">
+    <section id="resumes" class="section reveal">
+      <p class="eyebrow">06 · For recruiters</p>
       <h2>Résumés</h2>
       <p class="section-note">Role-specific, one-page versions — pick the one that matches your opening.</p>
       <div class="resume-links" id="resume-links"></div>
     </section>
 
-    <section id="contact" class="section contact">
-      <h2>Contact</h2>
+    <section id="contact" class="section contact reveal">
+      <p class="eyebrow">07 · Say hello</p>
+      <h2>Let’s work together</h2>
       <p id="contact-line"></p>
       <div class="hero-actions" id="contact-actions"></div>
     </section>
