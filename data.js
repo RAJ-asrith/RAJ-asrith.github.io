@@ -17,7 +17,7 @@ window.PORTFOLIO = {
   stats: [
     { value: "9 mo", label: "Internship at DRDL (DRDO)" },
     { value: "2026", label: "B.E. Computer Science, MVSR" },
-    { value: "7.85", label: "CGPA / 10" },
+    { value: "7.5", label: "CGPA / 10" },
     { value: "4", label: "Role-specific résumés" },
   ],
   highlights: [
@@ -27,7 +27,7 @@ window.PORTFOLIO = {
   ],
 
   about: [
-    "I am a Computer Science graduate from MVSR Engineering College, Hyderabad (2022–2026, CGPA 7.85/10), with nine months of software development internship experience at the Defence Research and Development Laboratory (DRDL), DRDO.",
+    "I am a Computer Science graduate from MVSR Engineering College, Hyderabad (2022–2026, CGPA 7.5/10), with nine months of software development internship experience at the Defence Research and Development Laboratory (DRDL), DRDO.",
     "At DRDL I worked on database-backed internal applications, document tracking with role-based access, and search functionality involving PDF text extraction, preprocessing, indexing, and ranked retrieval. My interests span Generative AI and LLM applications, full-stack development, and data-driven problem-solving.",
   ],
 
@@ -81,7 +81,7 @@ window.PORTFOLIO = {
       degree: "B.E. in Computer Science and Engineering",
       school: "MVSR Engineering College (Autonomous), Hyderabad",
       period: "2022 – 2026",
-      detail: "CGPA: 7.85/10",
+      detail: "CGPA: 7.5/10",
     },
   ],
 
